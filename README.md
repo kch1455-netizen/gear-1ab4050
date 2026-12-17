@@ -3,11 +3,12 @@
 **4050 가전·골프·생활템 스펙 & 유지비 비교 랩** — `side-hustle/kr-blogs-plan.md` 트랙 B 초기 사이트.
 순수 HTML/CSS/JS, 빌드 도구·프레임워크 없음. 광고·제휴 링크 없이 공식 스펙·공개 가격 기반 비교 정보만 싣습니다.
 
-> **도메인 주의**: 아직 도메인이 정해지지 않아 canonical·OG·JSON-LD·sitemap·RSS의 기준 주소를
-> 임시로 `https://gearlab4050.com`으로 두었습니다. 도메인을 등록하면 아래 명령으로 한 번에 치환하세요.
+> **도메인 주의**: 아직 개인 도메인이 없어 canonical·OG·JSON-LD·sitemap·RSS의 기준 주소는
+> 현재 라이브 주소 `https://gear-1ab4050.kch1455.workers.dev`로 통일되어 있습니다(2026-12-17).
+> 도메인을 등록하면 `side-hustle/kr-gear-build/build.py`의 `BASE`와 `validate.py`의 `BASE`를 바꾸고 재빌드하세요.
 >
 > ```bash
-> grep -rl "gearlab4050.com" side-hustle/kr-gear-site | xargs sed -i 's/gearlab4050\.com/새도메인.com/g'
+> cd side-hustle/kr-gear-build && python3 build.py && python3 validate.py
 > ```
 > 문의 이메일 `hello@gearlab4050.com`도 새 도메인에 맞춰 바꾸거나 Cloudflare Email Routing으로 전달하세요.
 
@@ -76,7 +77,7 @@ kr-gear-site/
 
 ## 게시 전 확인
 
-- **도메인 치환**: `gearlab4050.com` → 실제 도메인 (sitemap·rss·canonical·JSON-LD·OG 포함).
+- **도메인 치환**: `gear-1ab4050.kch1455.workers.dev` → 실제 도메인 (kr-gear-build의 `BASE` 두 곳 수정 후 재빌드; sitemap·rss·canonical·JSON-LD·OG 포함).
 - **이메일**: `hello@gearlab4050.com` → 실제 수신 메일(또는 Cloudflare Email Routing).
 - **검색 등록**: Google Search Console(소유확인 메타태그 추가), 네이버 서치어드바이저(사이트맵 + **RSS 제출** — 네이버 블로그 탭 수집용), 다음 검색 등록.
 - **광고·제휴**: 아직 없음. 도입 시 (1) 글 첫 부분 대가성 표시 (2) `privacy.html` 광고 쿠키 고지 (3) `disclaimer.html` 갱신.
